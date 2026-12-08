@@ -5,6 +5,11 @@
 </p>
 
 <p align="center">
+  <a href="https://jenwin.io"><b>Website</b></a> ·
+  <a href="https://www.linkedin.com/in/jensen-kohlmeyer-543b43385/"><b>LinkedIn</b></a>
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Lean_4-0A0A0A?style=flat-square&logo=lean&logoColor=white" alt="Lean 4">
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
@@ -80,4 +85,4 @@ accessibility options, and in-page automated tests for rules, UI, sound and long
 
 ---
 
-<p align="center"><sub>Open to research collaboration. Open an issue on any repository to get in touch.</sub></p>
+<p align="center"><sub>Open to research collaboration. Full portfolio at <a href="https://jenwin.io">jenwin.io</a>.</sub></p>
